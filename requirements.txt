@@ -1,0 +1,4 @@
+fastmcp
+google-api-python-client
+google-auth-oauthlib
+keyring

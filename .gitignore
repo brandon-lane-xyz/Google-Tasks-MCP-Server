@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+.venv/
+ENV/
+env/
+pythonv/
+
+# Environment and Secrets
+.env
+.env.*
+!.env.example
+client_secret*.json
+credentials*.json
+token*.json
+*.p12
+*.pem
+.agent/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# uv
+.python-version
+# uv.lock is usually committed for applications, but if preferred to ignore:
+# uv.lock
+
+# Project Specific
+docs/img/temp/
+TODO.md
